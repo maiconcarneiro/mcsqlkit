@@ -9,7 +9,7 @@
  Author: Maicon Carneiro | dibiei.blog
 */
 SET FEEDBACK OFF
-alter session set nls_date_format='yy-mm-ddyy Dy';
+alter session set nls_date_format='yyyy-mm-dd Dy';
 
 SET VERIFY OFF
 SET PAGES 50

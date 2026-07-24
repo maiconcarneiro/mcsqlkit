@@ -43,15 +43,15 @@ PROMPT ################################ Standby Checkpoint #####################
 PROMPT
 col collection_date format a20
 col min_time format a20
-select to_char(sysdate,'yy-mm-ddyy hh24:mi:ss') as collection_date,
+select to_char(sysdate,'yyyy-mm-dd hh24:mi:ss') as collection_date,
 max(SEQUENCE#) sequence,
-to_char(max(FIRST_TIME),'yy-mm-ddyy hh24:mi:ss') min_time
+to_char(max(FIRST_TIME),'yyyy-mm-dd hh24:mi:ss') min_time
 from v$log_history;
 
 PROMPT
 PROMPT ############################### Datafile Checkpoints ##########################################
 PROMPT
-alter session set nls_date_format='yy-mm-ddyy hh24:mi:ss';
+alter session set nls_date_format='yyyy-mm-dd hh24:mi:ss';
 select checkpoint_time, count(*)
 from v$datafile_header d
 group by checkpoint_time

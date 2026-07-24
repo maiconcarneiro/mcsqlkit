@@ -1,3 +1,10 @@
+-- Script longrman.sql
+-- This script shows the longops sessions from RMAN, and the estimated time remaining for each operation.
+-- Usage: @llongrman
+--
+-- Maicon Carneiro (dibiei.blog)
+--
+--
 set linesize 300
 set pagesize 500
 col sid format 99999
@@ -12,7 +19,7 @@ select s.machine,
        l.inst_id,
        l.sid,
        l.target,
-       to_char(start_time,'yy-mm-ddyy hh24:mi:ss') as "Start time",
+       to_char(start_time,'yyyy-mm-dd hh24:mi:ss') as "Start time",
        round(l.elapsed_seconds/60,2)  as "Min Elapsed",
        round(time_remaining/60,2)     as "Min Remaining",
        round(sofar/totalwork*100,2)   as "% Work",

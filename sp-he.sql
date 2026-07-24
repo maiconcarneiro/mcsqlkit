@@ -1,6 +1,6 @@
 set verify off
 set feedback off
-alter session set nls_date_format='yy-mm-ddyy';
+alter session set nls_date_format='yyyy-mm-dd';
 set linesize 400
 set pages 50
 col begin_snap     heading "Date"              format a10

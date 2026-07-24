@@ -16,7 +16,7 @@ col src_dbname format a30
 col tablespace_name format a20
 col registration_type format a30
 col most_recent_snap_id heading 'Most Recent|Snap ID' format 999999
-alter session set nls_timestamp_format='yy-mm-ddyy hh24:mi:ss';
+alter session set nls_timestamp_format='yyyy-mm-dd hh24:mi:ss';
 
 -- check the release version of the database
 -- 12cR1+ include the CON_ID column in the views

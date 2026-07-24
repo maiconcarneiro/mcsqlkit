@@ -10,13 +10,13 @@ col Phys_IO_MBps_Write format 999,999,999,999.99
 col Phys_IO_MBps_Total format 999,999,999,999.99
 col start_time format a20
 col end_time format a20
-alter session set nls_date_format='yy-mm-ddyy hh24:mi';
+alter session set nls_date_format='yyyy-mm-dd hh24:mi';
 PROMPT ###############################################################################################
 PROMPT #                      TOP 10 IOPS and THROUGHPUT from AWR
 PROMPT ###############################################################################################
 select instance_name as instance, host_name as server, sysdate as "Collection date:" from gv$instance;
 select min(begin_time) OLDEST , max(end_time) MOST_RECENT from dba_hist_sysmetric_summary;
---alter session set nls_date_format='yy-mm-ddyy';
+--alter session set nls_date_format='yyyy-mm-dd';
 PROMPT
 PROMPT ********************************** TOP 30 IOPS **************************************************
 select * from (

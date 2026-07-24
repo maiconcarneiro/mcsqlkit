@@ -1,7 +1,7 @@
 set linesize 400
 set pages 50
 SET FEEDBACK OFF
-alter session set nls_date_format='yy-mm-ddyy hh24:mi';
+alter session set nls_date_format='yyyy-mm-dd hh24:mi';
 
 set verify off
 

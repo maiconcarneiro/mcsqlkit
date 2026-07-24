@@ -40,7 +40,7 @@ PROMP Con. Name.: &VCNAME
 PROMP Aggregate.: &AGGR_FUNC
 PROMP
 
-alter session set nls_date_format='yy-mm-ddyy Dy';
+alter session set nls_date_format='yyyy-mm-dd Dy';
 set feedback on;
 
 PROMP 

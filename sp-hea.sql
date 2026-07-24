@@ -36,7 +36,7 @@ select
   --event_name,
   --wait_class,
   snap_id, snap_id+1 as snap_id2,
-  to_char( max(begin_snap) , 'yy-mm-ddyy Dy') as begin_snap,
+  to_char( max(begin_snap) , 'yyyy-mm-dd Dy') as begin_snap,
   to_char( max(begin_snap) , 'hh24:mi') as begin_time,
   to_char( max(end_snap) , 'hh24:mi') as end_tie,
   SUM(total_waits - total_waits_fg) AS total_waits_bg,

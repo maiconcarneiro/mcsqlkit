@@ -23,8 +23,8 @@ module,
 --program, 
 --status, 
 sql_id,
---to_char(logon_time,'yy-mm-ddyy hh24:mi:ss') as last_time, 
-to_char(NVL(SQL_EXEC_START,PREV_EXEC_START),'yy-mm-ddyy hh24:mi:ss') as last_time, 
+--to_char(logon_time,'yyyy-mm-dd hh24:mi:ss') as last_time, 
+to_char(NVL(SQL_EXEC_START,PREV_EXEC_START),'yyyy-mm-dd hh24:mi:ss') as last_time, 
 event
 from gv$session s
 where 1=1
