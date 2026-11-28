@@ -1,3 +1,15 @@
+/*
+ script: sp-sysstat-x.sql
+ author: Maicon Carneiro (dibiei.blog)
+
+ description: Matrix (day x hour) with the total of a SYSSTAT statistic per hour. Values are divided by 1000 in the query and again by 1000 (bytes: by 1024*1024), so bytes are not plain MBytes (known quirk, fixed in the AWR version).
+ Source.: STATSPACK (STATS$SYSSTAT)
+ inst_id = 0 for all instances (cluster), or the instance number.
+
+ usage..: SQL> @sp-sysstat-x <statistic> <days> <inst_id>
+ example: SQL> @sp-sysstat-x "physical read total bytes" 7 0
+*/
+
 set linesize 400
 set pages 50
 SET FEEDBACK OFF

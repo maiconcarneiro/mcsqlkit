@@ -1,6 +1,6 @@
 /*
  Script to generate a matrix with the DB Node CPU Load Average (captured by AWR)
- Syntax: SQL>@load <Qtd. Days> <Inst ID> (Where Inst ID = 0 sums all instances in the cluster)
+ Syntax: SQL>@load <Qty. Days> <Inst ID> (Where Inst ID = 0 sums all instances in the cluster)
  Example: SQL>@execs @execs c3bpu9sapxhpw 10 1 
  
  Maicon Carneiro | Salvador-BA, 18/11/2022

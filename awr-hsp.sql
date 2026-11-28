@@ -1,5 +1,5 @@
 /*
- sctipt: awr-hsp.sql
+ script: awr-hsp.sql
  author: Maicon Carneiro (dibiei.blog)
 */
 

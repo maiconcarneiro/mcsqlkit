@@ -1,7 +1,7 @@
 /*
  Script to generate a matrix with the first snap_id of every hour in the AWR
- Syntax: SQL>@snaps <Qtd. Days>
- Exemple: SQL>@snaps 30
+ Syntax: SQL>@snaps <Qty. Days>
+ Example: SQL>@snaps 30
  
  Maicon Carneiro (dibiei.blog) | Salvador-BA, 23/11/2022
 */

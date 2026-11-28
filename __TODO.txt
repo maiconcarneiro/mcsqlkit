@@ -5,6 +5,8 @@ Review the script sta.sql on 12c (PLS-00306: wrong number or types of arguments 
 Complete the sp-topapp.sql script creation.
 Create a awr-topapp.sql like sp-topapp.sql and create a topapp.sql script for dynamic awr / statspack scenarios.
 Improve awr-hs.sql and awr-hsa.sql scripts to include application wait time.
+@login script is showing "Enter value for _conn_type_msg_info:" on 11gR2
+@pw script fail with "ORA-00942: table or view does not exist" on 11gR2 due "(select dbid from v$containers)"
 
 
 ## 2025/08/20

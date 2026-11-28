@@ -1,3 +1,15 @@
+/*
+ script: sp-sysstat-x2.sql
+ author: Maicon Carneiro (dibiei.blog)
+
+ description: Matrix (day x hour) with the per second rate of a SYSSTAT statistic per hour. Bytes are shown in MBytes, other values are divided by 1000.
+ Source.: STATSPACK (STATS$SYSSTAT)
+ inst_id = 0 for all instances (cluster), or the instance number.
+
+ usage..: SQL> @sp-sysstat-x2 <statistic> <days> <inst_id>
+ example: SQL> @sp-sysstat-x2 "redo size" 7 0
+*/
+
 set linesize 400
 set pages 50
 SET FEEDBACK OFF

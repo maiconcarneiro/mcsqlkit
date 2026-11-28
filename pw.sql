@@ -17,7 +17,8 @@ from table (DBMS_XPLAN.DISPLAY_WORKLOAD_REPOSITORY
   (sql_id           => '&1'
    ,plan_hash_value => '&2'
    ,dbid            => (select dbid from v$database)
-   ,con_dbid        => (select dbid from v$containers)
+   --,con_dbid        => (select dbid from v$containers)
+   ,con_dbid        => (select dbid from v$containers where con_id = sys_context('USERENV','CON_ID'))
    ,format          => 'ALL ALLSTATS LAST +OUTLINE +NOTE +PEEKED_BINDS +PROJECTION +ALIAS +COST +BYTES +PARALLEL +PARTITION +REMOTE +ADAPTIVE'
    ,awr_location    => (CASE WHEN SYS_CONTEXT('USERENV','CON_ID') <=1 THEN 'AWR_ROOT' ELSE 'AWR_PDB' END) /* AWR_ROOT or AWR_PDB */
   )

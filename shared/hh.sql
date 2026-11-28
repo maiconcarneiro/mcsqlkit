@@ -1,6 +1,6 @@
 /*
- Query para listar o resumo de PHV usado por cada SQL ID no AWR
- Compartilhado por André Moreno
+ Query to list the summary of the PHVs used by each SQL ID in the AWR
+ Shared by André Moreno
 */
 
 SET verify OFF
@@ -51,7 +51,7 @@ GROUP BY p.sql_id
 ORDER BY first_parsed;
 
 /*
- Complemento usado pelo script coe_xfr_sql_profile.sql (carlos.sierra@oracle.com)
+ Complement used by the script coe_xfr_sql_profile.sql (carlos.sierra@oracle.com)
 */
 
 DEF sql_id = '&&1';

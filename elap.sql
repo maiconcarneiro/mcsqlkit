@@ -1,6 +1,6 @@
 /*
  Script to generate a matrix with the SQL ID execution count by day and hour
- Syntax: SQL>@execs <SQL_ID> <Qtd. Days> <Inst ID> <measure> (Where Inst ID = 0 sums all instances of the cluster)
+ Syntax: SQL>@execs <SQL_ID> <Qty. Days> <Inst ID> <measure> (Where Inst ID = 0 sums all instances of the cluster)
  "measure" can be ms for Milliseconds or sec for seconds
  Example: SQL>@execs c3bpu9sapxhpw 10 1 ms
  

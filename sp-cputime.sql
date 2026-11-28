@@ -1,6 +1,6 @@
 /*
  Script to generate a matrix with the instance DB Time per day and hour
- Syntax: SQL>@sp-dbtime <Qtd. Days> <Inst ID> (Where Inst ID = 0 sums all instances in the cluster)
+ Syntax: SQL>@sp-dbtime <Qty. Days> <Inst ID> (Where Inst ID = 0 sums all instances in the cluster)
  Example: SQL>@sp-dbtime 30 1 
  
  Maicon Carneiro | Salvador-BA, 22/05/2025

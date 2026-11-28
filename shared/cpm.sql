@@ -1,6 +1,6 @@
 /*
- Query para comparar o tempo de execucao das querys das sessoes ativas vs historico do AWR
- Compartilhado por André Moreno
+ Query to compare the execution time of the active sessions' queries vs the AWR history
+ Shared by André Moreno
 */
 
 

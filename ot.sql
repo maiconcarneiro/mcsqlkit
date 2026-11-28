@@ -33,7 +33,7 @@ select vs.inst_id,
        vt.xidsqn, 
        vt.used_ublk,
        vt.start_date
- from gv$transaction vt, 
-      gv$session vs 
-where vt.addr = vs.taddr 
+ from gv$transaction vt,
+      gv$session vs
+where vt.addr = vs.taddr
 order by vt.start_date ;

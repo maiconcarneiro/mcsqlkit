@@ -1,3 +1,15 @@
+/*
+ script: sp-sysstat-d.sql
+ author: Maicon Carneiro (dibiei.blog)
+
+ description: History of a SYSSTAT statistic per day: total, per second and per transaction.
+ Source.: STATSPACK (STATS$SYSSTAT)
+ inst_id = 0 for all instances (cluster), or the instance number.
+
+ usage..: SQL> @sp-sysstat-d <statistic> <days> <inst_id>
+ example: SQL> @sp-sysstat-d "user commits" 7 0
+*/
+
 set linesize 400
 set pages 40
 SET FEEDBACK OFF

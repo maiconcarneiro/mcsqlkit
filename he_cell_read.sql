@@ -49,7 +49,7 @@ select
 from (
  select dbid, instance_number, snap_id, event_name, wait_class, total_waits, (time_waited_micro/1000000) time_waited
   from dba_hist_system_event
-  where event_name like 'cell single block physical read%' -- filtro especifico
+  where event_name like 'cell single block physical read%' -- specific filter
 ) stats, dba_hist_snapshot s
  where stats.instance_number=s.instance_number
   and stats.snap_id=s.snap_id

@@ -1,5 +1,5 @@
 /*
- Script utilizado pela V8.Consulting para exibir os locks ordenados pela sessão mais ofensora.
+ Script used by V8.Consulting to display the locks ordered by the most offending session.
 */
 
 SET ECHO        OFF

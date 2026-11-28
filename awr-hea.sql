@@ -51,7 +51,7 @@ select
 from (
  select dbid, instance_number, snap_id, event_name, wait_class, total_waits, round(time_waited_micro/1000000, 2) time_waited
   from dba_hist_system_event
-  where event_name = '&1' -- filtro especifico
+  where event_name = '&1' -- specific filter
 ) stats, dba_hist_snapshot s
  where stats.instance_number=s.instance_number
   and stats.snap_id=s.snap_id

@@ -79,7 +79,7 @@ from (
         (time_waited_micro_fg/1000000) as time_waited_fg,
         (time_waited_micro/1000000) time_waited
   from dba_hist_system_event
-  where event_name = '&1' -- filtro especifico
+  where event_name = '&1' -- specific filter
 ) stats, dba_hist_snapshot s
  where stats.instance_number=s.instance_number
   and stats.snap_id=s.snap_id
